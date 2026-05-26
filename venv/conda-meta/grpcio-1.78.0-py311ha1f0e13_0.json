@@ -1,0 +1,1016 @@
+{
+  "build": "py311ha1f0e13_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "libabseil * cxx17*",
+    "libabseil >=20260107.0,<20260108.0a0",
+    "libgrpc 1.78.0 hecd3d80_0",
+    "python >=3.11,<3.12.0a0",
+    "typing-extensions >=4.12,<5",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "extracted_package_dir": "C:\\Users\\rashm\\anaconda3\\pkgs\\grpcio-1.78.0-py311ha1f0e13_0",
+  "files": [
+    "Lib/site-packages/grpc/__init__.py",
+    "Lib/site-packages/grpc/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_auth.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_channel.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_common.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_compression.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_grpcio_metadata.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_interceptor.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_observability.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_plugin_wrapping.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_runtime_protos.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_server.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_simple_stubs.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_typing.cpython-311.pyc",
+    "Lib/site-packages/grpc/__pycache__/_utilities.cpython-311.pyc",
+    "Lib/site-packages/grpc/_auth.py",
+    "Lib/site-packages/grpc/_channel.py",
+    "Lib/site-packages/grpc/_common.py",
+    "Lib/site-packages/grpc/_compression.py",
+    "Lib/site-packages/grpc/_cython/__init__.py",
+    "Lib/site-packages/grpc/_cython/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/_cython/_credentials/roots.pem",
+    "Lib/site-packages/grpc/_cython/_cygrpc/__init__.py",
+    "Lib/site-packages/grpc/_cython/_cygrpc/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/_cython/cygrpc.cp311-win_amd64.pyd",
+    "Lib/site-packages/grpc/_grpcio_metadata.py",
+    "Lib/site-packages/grpc/_interceptor.py",
+    "Lib/site-packages/grpc/_observability.py",
+    "Lib/site-packages/grpc/_plugin_wrapping.py",
+    "Lib/site-packages/grpc/_runtime_protos.py",
+    "Lib/site-packages/grpc/_server.py",
+    "Lib/site-packages/grpc/_simple_stubs.py",
+    "Lib/site-packages/grpc/_typing.py",
+    "Lib/site-packages/grpc/_utilities.py",
+    "Lib/site-packages/grpc/aio/__init__.py",
+    "Lib/site-packages/grpc/aio/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_base_call.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_base_channel.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_base_server.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_call.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_channel.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_interceptor.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_metadata.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_server.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_typing.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/__pycache__/_utils.cpython-311.pyc",
+    "Lib/site-packages/grpc/aio/_base_call.py",
+    "Lib/site-packages/grpc/aio/_base_channel.py",
+    "Lib/site-packages/grpc/aio/_base_server.py",
+    "Lib/site-packages/grpc/aio/_call.py",
+    "Lib/site-packages/grpc/aio/_channel.py",
+    "Lib/site-packages/grpc/aio/_interceptor.py",
+    "Lib/site-packages/grpc/aio/_metadata.py",
+    "Lib/site-packages/grpc/aio/_server.py",
+    "Lib/site-packages/grpc/aio/_typing.py",
+    "Lib/site-packages/grpc/aio/_utils.py",
+    "Lib/site-packages/grpc/beta/__init__.py",
+    "Lib/site-packages/grpc/beta/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/beta/__pycache__/_client_adaptations.cpython-311.pyc",
+    "Lib/site-packages/grpc/beta/__pycache__/_metadata.cpython-311.pyc",
+    "Lib/site-packages/grpc/beta/__pycache__/_server_adaptations.cpython-311.pyc",
+    "Lib/site-packages/grpc/beta/__pycache__/implementations.cpython-311.pyc",
+    "Lib/site-packages/grpc/beta/__pycache__/interfaces.cpython-311.pyc",
+    "Lib/site-packages/grpc/beta/__pycache__/utilities.cpython-311.pyc",
+    "Lib/site-packages/grpc/beta/_client_adaptations.py",
+    "Lib/site-packages/grpc/beta/_metadata.py",
+    "Lib/site-packages/grpc/beta/_server_adaptations.py",
+    "Lib/site-packages/grpc/beta/implementations.py",
+    "Lib/site-packages/grpc/beta/interfaces.py",
+    "Lib/site-packages/grpc/beta/utilities.py",
+    "Lib/site-packages/grpc/experimental/__init__.py",
+    "Lib/site-packages/grpc/experimental/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/experimental/__pycache__/gevent.cpython-311.pyc",
+    "Lib/site-packages/grpc/experimental/__pycache__/session_cache.cpython-311.pyc",
+    "Lib/site-packages/grpc/experimental/aio/__init__.py",
+    "Lib/site-packages/grpc/experimental/aio/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/experimental/gevent.py",
+    "Lib/site-packages/grpc/experimental/session_cache.py",
+    "Lib/site-packages/grpc/framework/__init__.py",
+    "Lib/site-packages/grpc/framework/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/common/__init__.py",
+    "Lib/site-packages/grpc/framework/common/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/common/__pycache__/cardinality.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/common/__pycache__/style.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/common/cardinality.py",
+    "Lib/site-packages/grpc/framework/common/style.py",
+    "Lib/site-packages/grpc/framework/foundation/__init__.py",
+    "Lib/site-packages/grpc/framework/foundation/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/foundation/__pycache__/abandonment.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/foundation/__pycache__/callable_util.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/foundation/__pycache__/future.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/foundation/__pycache__/logging_pool.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/foundation/__pycache__/stream.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/foundation/__pycache__/stream_util.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/foundation/abandonment.py",
+    "Lib/site-packages/grpc/framework/foundation/callable_util.py",
+    "Lib/site-packages/grpc/framework/foundation/future.py",
+    "Lib/site-packages/grpc/framework/foundation/logging_pool.py",
+    "Lib/site-packages/grpc/framework/foundation/stream.py",
+    "Lib/site-packages/grpc/framework/foundation/stream_util.py",
+    "Lib/site-packages/grpc/framework/interfaces/__init__.py",
+    "Lib/site-packages/grpc/framework/interfaces/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/interfaces/base/__init__.py",
+    "Lib/site-packages/grpc/framework/interfaces/base/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/interfaces/base/__pycache__/base.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/interfaces/base/__pycache__/utilities.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/interfaces/base/base.py",
+    "Lib/site-packages/grpc/framework/interfaces/base/utilities.py",
+    "Lib/site-packages/grpc/framework/interfaces/face/__init__.py",
+    "Lib/site-packages/grpc/framework/interfaces/face/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/interfaces/face/__pycache__/face.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/interfaces/face/__pycache__/utilities.cpython-311.pyc",
+    "Lib/site-packages/grpc/framework/interfaces/face/face.py",
+    "Lib/site-packages/grpc/framework/interfaces/face/utilities.py",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/INSTALLER",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/METADATA",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/RECORD",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/REQUESTED",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/WHEEL",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/direct_url.json",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/licenses/LICENSE",
+    "Lib/site-packages/grpcio-1.78.0.dist-info/top_level.txt"
+  ],
+  "fn": "grpcio-1.78.0-py311ha1f0e13_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\rashm\\anaconda3\\pkgs\\grpcio-1.78.0-py311ha1f0e13_0",
+    "type": 1
+  },
+  "md5": "9373f917d6bb206d49cb88d48e8b781a",
+  "name": "grpcio",
+  "package_tarball_full_path": "C:\\Users\\rashm\\anaconda3\\pkgs\\grpcio-1.78.0-py311ha1f0e13_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/grpc/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0f3781d619745fa3dcdf116ca26e6850a7bafd709027f2a19bf2470d1d150bbc",
+        "sha256_in_prefix": "0f3781d619745fa3dcdf116ca26e6850a7bafd709027f2a19bf2470d1d150bbc",
+        "size_in_bytes": 82325
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c48e003013776df5c93809f8bf2c8cbe63fcf4bb2ebdb6a60b6eb132b724a376",
+        "sha256_in_prefix": "c48e003013776df5c93809f8bf2c8cbe63fcf4bb2ebdb6a60b6eb132b724a376",
+        "size_in_bytes": 94707
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_auth.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c1308533174cb4b057332deab221212eac2c0d9ef412d9ef70744d031de2805a",
+        "sha256_in_prefix": "c1308533174cb4b057332deab221212eac2c0d9ef412d9ef70744d031de2805a",
+        "size_in_bytes": 3357
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_channel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7f4b0114bcb52a3b11f62cedcb57cb32e352143114b572a88ef17ccf909f77a7",
+        "sha256_in_prefix": "7f4b0114bcb52a3b11f62cedcb57cb32e352143114b572a88ef17ccf909f77a7",
+        "size_in_bytes": 103694
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_common.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "76202a266b2785014d13faf9432d89be03b9d13435d4e6447a7bd767aed1091c",
+        "sha256_in_prefix": "76202a266b2785014d13faf9432d89be03b9d13435d4e6447a7bd767aed1091c",
+        "size_in_bytes": 8744
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_compression.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "32f8c345ee7227aef5a254621da1c746efac11b33320e644cb0d5bb02c07a55a",
+        "sha256_in_prefix": "32f8c345ee7227aef5a254621da1c746efac11b33320e644cb0d5bb02c07a55a",
+        "size_in_bytes": 2009
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_grpcio_metadata.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c3de51a8393b9dd5c7b519e8b649b8f6daef7a7b5f057ccbcedffc49963c6a8b",
+        "sha256_in_prefix": "c3de51a8393b9dd5c7b519e8b649b8f6daef7a7b5f057ccbcedffc49963c6a8b",
+        "size_in_bytes": 172
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_interceptor.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "73076a0caea5a94e1e15ff18cf4f87aaefc84ca9f5c2a5126b1e69654d8eb47f",
+        "sha256_in_prefix": "73076a0caea5a94e1e15ff18cf4f87aaefc84ca9f5c2a5126b1e69654d8eb47f",
+        "size_in_bytes": 33376
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_observability.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c6aeb2efa69b67478c73fe7d3155aadc63f47396abfb4dbf3750294bcae85f6a",
+        "sha256_in_prefix": "c6aeb2efa69b67478c73fe7d3155aadc63f47396abfb4dbf3750294bcae85f6a",
+        "size_in_bytes": 13832
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_plugin_wrapping.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c3a1d2be9ea10fb2755f8f3c8efc10cbb4e054bbc857aa5bcc038c989b1c05ff",
+        "sha256_in_prefix": "c3a1d2be9ea10fb2755f8f3c8efc10cbb4e054bbc857aa5bcc038c989b1c05ff",
+        "size_in_bytes": 6318
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_runtime_protos.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c8caeb91ecc8a7f3995fb7b7dad4cc0c137a1f7298343c970c834f5e5cbed343",
+        "sha256_in_prefix": "c8caeb91ecc8a7f3995fb7b7dad4cc0c137a1f7298343c970c834f5e5cbed343",
+        "size_in_bytes": 6300
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_server.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7b7eec2e44cf83d8ec02ba92ab3ac387771147a7c473b15db5db1693d84d71f6",
+        "sha256_in_prefix": "7b7eec2e44cf83d8ec02ba92ab3ac387771147a7c473b15db5db1693d84d71f6",
+        "size_in_bytes": 69100
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_simple_stubs.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ce5408a4c3ef237b570768eff0fbcc9e997cb24a9a89031f25e649f66bc9761a",
+        "sha256_in_prefix": "ce5408a4c3ef237b570768eff0fbcc9e997cb24a9a89031f25e649f66bc9761a",
+        "size_in_bytes": 26756
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_typing.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3d47f954f4cc115f05778614a11e83fdc95502a156aaf5f3815c9784f58991d0",
+        "sha256_in_prefix": "3d47f954f4cc115f05778614a11e83fdc95502a156aaf5f3815c9784f58991d0",
+        "size_in_bytes": 2607
+      },
+      {
+        "_path": "Lib/site-packages/grpc/__pycache__/_utilities.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8050be1299348cd7c696517647ae118d369ebf4e079c38d2348d77ace181c952",
+        "sha256_in_prefix": "8050be1299348cd7c696517647ae118d369ebf4e079c38d2348d77ace181c952",
+        "size_in_bytes": 12246
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_auth.py",
+        "path_type": "hardlink",
+        "sha256": "f2f7ad895cb980b0ad87bec8b1119d84e80716b0b5ad619eff7ea5a4c1bc3723",
+        "sha256_in_prefix": "f2f7ad895cb980b0ad87bec8b1119d84e80716b0b5ad619eff7ea5a4c1bc3723",
+        "size_in_bytes": 2650
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_channel.py",
+        "path_type": "hardlink",
+        "sha256": "f9fec989c0cb7f0095341b4894347e8beab6b09134025d4170c298ffba5e7318",
+        "sha256_in_prefix": "f9fec989c0cb7f0095341b4894347e8beab6b09134025d4170c298ffba5e7318",
+        "size_in_bytes": 80212
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_common.py",
+        "path_type": "hardlink",
+        "sha256": "96f1bc05cc01e1cd50565c4889562238a2468b5575eb463292209b92a60f55c3",
+        "sha256_in_prefix": "96f1bc05cc01e1cd50565c4889562238a2468b5575eb463292209b92a60f55c3",
+        "size_in_bytes": 6726
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_compression.py",
+        "path_type": "hardlink",
+        "sha256": "f2473161b852f8e7f3df13fd2c79d1ee94e40e4acbe3348482d49086127fab82",
+        "sha256_in_prefix": "f2473161b852f8e7f3df13fd2c79d1ee94e40e4acbe3348482d49086127fab82",
+        "size_in_bytes": 1983
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_cython/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_cython/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "55dbbcef8e07576a8292b3fbdbcfaf488f0281dce18fa1f766e859d2e709bc4c",
+        "sha256_in_prefix": "55dbbcef8e07576a8292b3fbdbcfaf488f0281dce18fa1f766e859d2e709bc4c",
+        "size_in_bytes": 151
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_cython/_credentials/roots.pem",
+        "path_type": "hardlink",
+        "sha256": "96143344c4ae109588125b2c41d5daf654a5fafc6e23fac37f7ba3d29da7e776",
+        "sha256_in_prefix": "96143344c4ae109588125b2c41d5daf654a5fafc6e23fac37f7ba3d29da7e776",
+        "size_in_bytes": 264440
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_cython/_cygrpc/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_cython/_cygrpc/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a9324c63f7032f577a261266f1ea0fa5b4ceab4fc55056553e9f3783f005804b",
+        "sha256_in_prefix": "a9324c63f7032f577a261266f1ea0fa5b4ceab4fc55056553e9f3783f005804b",
+        "size_in_bytes": 159
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_cython/cygrpc.cp311-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "09f12960254804020003788266578acb7648ed2a7af54d284f85d7052ed7e5b0",
+        "sha256_in_prefix": "09f12960254804020003788266578acb7648ed2a7af54d284f85d7052ed7e5b0",
+        "size_in_bytes": 1033544
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_grpcio_metadata.py",
+        "path_type": "hardlink",
+        "sha256": "df21b6a64462b88309a3729657b0c8f271d8b4b8a97a654ae5dbf95853816aac",
+        "sha256_in_prefix": "df21b6a64462b88309a3729657b0c8f271d8b4b8a97a654ae5dbf95853816aac",
+        "size_in_bytes": 26
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_interceptor.py",
+        "path_type": "hardlink",
+        "sha256": "b1b55f049e49ca78e4c64de6f79ad0c9101c1fa3664a4f19dc969ee1b0ca6a3c",
+        "sha256_in_prefix": "b1b55f049e49ca78e4c64de6f79ad0c9101c1fa3664a4f19dc969ee1b0ca6a3c",
+        "size_in_bytes": 25804
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_observability.py",
+        "path_type": "hardlink",
+        "sha256": "09e2257d6e6a06fe72925785ab44e115b638e40ec2159db2c70ad40b5b615fa0",
+        "sha256_in_prefix": "09e2257d6e6a06fe72925785ab44e115b638e40ec2159db2c70ad40b5b615fa0",
+        "size_in_bytes": 10551
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_plugin_wrapping.py",
+        "path_type": "hardlink",
+        "sha256": "4dde6f9b82d667861f527257eb62e40794a9447b143688d47c30a2b9c5c0c005",
+        "sha256_in_prefix": "4dde6f9b82d667861f527257eb62e40794a9447b143688d47c30a2b9c5c0c005",
+        "size_in_bytes": 4407
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_runtime_protos.py",
+        "path_type": "hardlink",
+        "sha256": "a3914d4ca2078373860a16ea84ba5b3b67616bccf524dfbb28f03dcd6e14e44e",
+        "sha256_in_prefix": "a3914d4ca2078373860a16ea84ba5b3b67616bccf524dfbb28f03dcd6e14e44e",
+        "size_in_bytes": 5749
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_server.py",
+        "path_type": "hardlink",
+        "sha256": "1475cbead869142bb56417e8c5e00f0caa788b8e7c847284b38d397d2c1aebb9",
+        "sha256_in_prefix": "1475cbead869142bb56417e8c5e00f0caa788b8e7c847284b38d397d2c1aebb9",
+        "size_in_bytes": 50360
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_simple_stubs.py",
+        "path_type": "hardlink",
+        "sha256": "b6291492a3a83854617da574aa06a0cbe16458157303960510cc97f7d44d7158",
+        "sha256_in_prefix": "b6291492a3a83854617da574aa06a0cbe16458157303960510cc97f7d44d7158",
+        "size_in_bytes": 24504
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_typing.py",
+        "path_type": "hardlink",
+        "sha256": "c980d3dcf6961bc4586c7cd3ff2f4e6a598c3a5744ea9046a1b12842606d6e3e",
+        "sha256_in_prefix": "c980d3dcf6961bc4586c7cd3ff2f4e6a598c3a5744ea9046a1b12842606d6e3e",
+        "size_in_bytes": 2790
+      },
+      {
+        "_path": "Lib/site-packages/grpc/_utilities.py",
+        "path_type": "hardlink",
+        "sha256": "261e02e450e74f99c0bf367774f74b78f02aed03c017fa3047584f3deb558b96",
+        "sha256_in_prefix": "261e02e450e74f99c0bf367774f74b78f02aed03c017fa3047584f3deb558b96",
+        "size_in_bytes": 6955
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b2074ee3dc1e54d0c5562fd9e561ce7789916caa1bc1fad5ed7164665bd30af3",
+        "sha256_in_prefix": "b2074ee3dc1e54d0c5562fd9e561ce7789916caa1bc1fad5ed7164665bd30af3",
+        "size_in_bytes": 3160
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "77a5a9aea18e309ffde69674ff6e6254cf9e63e5471e84f6021b7d6ded121b28",
+        "sha256_in_prefix": "77a5a9aea18e309ffde69674ff6e6254cf9e63e5471e84f6021b7d6ded121b28",
+        "size_in_bytes": 2665
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_base_call.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "45cebec3dfbf6b4896173315a8b720468b5bc19bc749535e198afe9f1e7c24c1",
+        "sha256_in_prefix": "45cebec3dfbf6b4896173315a8b720468b5bc19bc749535e198afe9f1e7c24c1",
+        "size_in_bytes": 9852
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_base_channel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9ae57c39a2e3a45e37d61580ec98125600bb0de2a0cbc8f986269ec79382fdab",
+        "sha256_in_prefix": "9ae57c39a2e3a45e37d61580ec98125600bb0de2a0cbc8f986269ec79382fdab",
+        "size_in_bytes": 16504
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_base_server.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b036f8979384f97b8dd9782d410c20165299be54c74a396e60be36cf73a654f8",
+        "sha256_in_prefix": "b036f8979384f97b8dd9782d410c20165299be54c74a396e60be36cf73a654f8",
+        "size_in_bytes": 16397
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_call.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b6e8593128cfa2d1267ba43370ee02762e9cf7a52e0b1c68c2e8bbcf2de657de",
+        "sha256_in_prefix": "b6e8593128cfa2d1267ba43370ee02762e9cf7a52e0b1c68c2e8bbcf2de657de",
+        "size_in_bytes": 37853
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_channel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "85276a3d2b8a9e379eaa721b9b21b40a4d00a47047c2fa3a268afd2ecb58facf",
+        "sha256_in_prefix": "85276a3d2b8a9e379eaa721b9b21b40a4d00a47047c2fa3a268afd2ecb58facf",
+        "size_in_bytes": 22919
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_interceptor.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6b797be9ee7d089cf7c6ac49984b762d1a60bc47caf819360a693a6e5bc3231f",
+        "sha256_in_prefix": "6b797be9ee7d089cf7c6ac49984b762d1a60bc47caf819360a693a6e5bc3231f",
+        "size_in_bytes": 50182
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_metadata.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "84100747e31535c48820d3c49c55f709a422622e12b6ad11214a466360edd650",
+        "sha256_in_prefix": "84100747e31535c48820d3c49c55f709a422622e12b6ad11214a466360edd650",
+        "size_in_bytes": 8211
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_server.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "916d592f93c199099c19103e2ef563cc7b9f0551c7a169fe30e199adfad59826",
+        "sha256_in_prefix": "916d592f93c199099c19103e2ef563cc7b9f0551c7a169fe30e199adfad59826",
+        "size_in_bytes": 10870
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_typing.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4e861cf323db5a1a51a5023216721d508c90f7fecd4a349f96dfd96d31a5ac28",
+        "sha256_in_prefix": "4e861cf323db5a1a51a5023216721d508c90f7fecd4a349f96dfd96d31a5ac28",
+        "size_in_bytes": 1370
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "77dfaac5d95e855c504c33a84d15f5d114adcf042e6f1baaed934a11e0a6af8d",
+        "sha256_in_prefix": "77dfaac5d95e855c504c33a84d15f5d114adcf042e6f1baaed934a11e0a6af8d",
+        "size_in_bytes": 584
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_base_call.py",
+        "path_type": "hardlink",
+        "sha256": "f999ef269a49eb8e9fdb1c21bc66655e68e7edde182055babfe19ddc8715bfd0",
+        "sha256_in_prefix": "f999ef269a49eb8e9fdb1c21bc66655e68e7edde182055babfe19ddc8715bfd0",
+        "size_in_bytes": 7560
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_base_channel.py",
+        "path_type": "hardlink",
+        "sha256": "c15c04949ef76df4d39180bd27a3598c2abeab6304bd338b49b3ac78d3f3afc9",
+        "sha256_in_prefix": "c15c04949ef76df4d39180bd27a3598c2abeab6304bd338b49b3ac78d3f3afc9",
+        "size_in_bytes": 13893
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_base_server.py",
+        "path_type": "hardlink",
+        "sha256": "787abd103527d5433a33e7bec126b1dd9320ac518ef030ca913b98c286c94d84",
+        "sha256_in_prefix": "787abd103527d5433a33e7bec126b1dd9320ac518ef030ca913b98c286c94d84",
+        "size_in_bytes": 12583
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_call.py",
+        "path_type": "hardlink",
+        "sha256": "8a3ec1f4e2024a7489e836aca96e32bb6cfb95272483f7a97d4498b0b181e36c",
+        "sha256_in_prefix": "8a3ec1f4e2024a7489e836aca96e32bb6cfb95272483f7a97d4498b0b181e36c",
+        "size_in_bytes": 25410
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_channel.py",
+        "path_type": "hardlink",
+        "sha256": "c2aec1b7fd9ca36f5195197e6429bedd651a6c1f23c66663020ea45b38133192",
+        "sha256_in_prefix": "c2aec1b7fd9ca36f5195197e6429bedd651a6c1f23c66663020ea45b38133192",
+        "size_in_bytes": 22066
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_interceptor.py",
+        "path_type": "hardlink",
+        "sha256": "a5a07ed21f39f79733c746ce6c49624b3889e00f62f0fa9457c7a6f511a5527f",
+        "sha256_in_prefix": "a5a07ed21f39f79733c746ce6c49624b3889e00f62f0fa9457c7a6f511a5527f",
+        "size_in_bytes": 41456
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_metadata.py",
+        "path_type": "hardlink",
+        "sha256": "e300bc4edb600ab14917cfd0c76cae09706998a9d3a494360d7579d1fcde8376",
+        "sha256_in_prefix": "e300bc4edb600ab14917cfd0c76cae09706998a9d3a494360d7579d1fcde8376",
+        "size_in_bytes": 5054
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_server.py",
+        "path_type": "hardlink",
+        "sha256": "4e066290230b4eab57e08c752e4090b462ab7912340e24aeacb71860dbfd00cc",
+        "sha256_in_prefix": "4e066290230b4eab57e08c752e4090b462ab7912340e24aeacb71860dbfd00cc",
+        "size_in_bytes": 9043
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_typing.py",
+        "path_type": "hardlink",
+        "sha256": "c4c946df7be7fd491d911bf7f54771e36d4159582de511c2bbc8095c0435f1da",
+        "sha256_in_prefix": "c4c946df7be7fd491d911bf7f54771e36d4159582de511c2bbc8095c0435f1da",
+        "size_in_bytes": 1378
+      },
+      {
+        "_path": "Lib/site-packages/grpc/aio/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "061e7e9503b6c6ccdd65e4c501615f16185a2b2db4965e24b9c0fa7ff6194e58",
+        "sha256_in_prefix": "061e7e9503b6c6ccdd65e4c501615f16185a2b2db4965e24b9c0fa7ff6194e58",
+        "size_in_bytes": 821
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "172f4370bb5eefa394dd76890a198b5782e32f56ad543365143e12dd301ab064",
+        "sha256_in_prefix": "172f4370bb5eefa394dd76890a198b5782e32f56ad543365143e12dd301ab064",
+        "size_in_bytes": 148
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__pycache__/_client_adaptations.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "548c559c0572ec10da5af1456f6190a5e35971535c02e9df29497f73db1270ea",
+        "sha256_in_prefix": "548c559c0572ec10da5af1456f6190a5e35971535c02e9df29497f73db1270ea",
+        "size_in_bytes": 29408
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__pycache__/_metadata.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b3cdaef76c6d055f308a08d025df2c8f685e8402d8cb0f6f61fe4155ca66212c",
+        "sha256_in_prefix": "b3cdaef76c6d055f308a08d025df2c8f685e8402d8cb0f6f61fe4155ca66212c",
+        "size_in_bytes": 2288
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__pycache__/_server_adaptations.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fcdffc1d921236a6670fcae8af1769c8deacb5f85377361ecded71fb58ee0616",
+        "sha256_in_prefix": "fcdffc1d921236a6670fcae8af1769c8deacb5f85377361ecded71fb58ee0616",
+        "size_in_bytes": 20712
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__pycache__/implementations.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3135e0515ebff68c18c5d5bfae79c746057fbacd36ad48effcea4360dcc1c678",
+        "sha256_in_prefix": "3135e0515ebff68c18c5d5bfae79c746057fbacd36ad48effcea4360dcc1c678",
+        "size_in_bytes": 12545
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__pycache__/interfaces.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "42d56d14b92d06e9932ed3d1ce38ede110d465699614f16b61b5becf1aada1b1",
+        "sha256_in_prefix": "42d56d14b92d06e9932ed3d1ce38ede110d465699614f16b61b5becf1aada1b1",
+        "size_in_bytes": 7528
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/__pycache__/utilities.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4004d8209d454bbe2f88caa87b161034b03eceda76616a31d26698a4297f4a17",
+        "sha256_in_prefix": "4004d8209d454bbe2f88caa87b161034b03eceda76616a31d26698a4297f4a17",
+        "size_in_bytes": 8148
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/_client_adaptations.py",
+        "path_type": "hardlink",
+        "sha256": "f0fdf0b52b513b019b94596104b2e7c71388d863db3208ad1b9822d2de66267d",
+        "sha256_in_prefix": "f0fdf0b52b513b019b94596104b2e7c71388d863db3208ad1b9822d2de66267d",
+        "size_in_bytes": 26880
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/_metadata.py",
+        "path_type": "hardlink",
+        "sha256": "56cb7fcfec1c64083f3b44a972f20058d4da5f1376a095b971b48759dc939eb4",
+        "sha256_in_prefix": "56cb7fcfec1c64083f3b44a972f20058d4da5f1376a095b971b48759dc939eb4",
+        "size_in_bytes": 1598
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/_server_adaptations.py",
+        "path_type": "hardlink",
+        "sha256": "2969e17fb365c0cabfd66751965fde80c4a33809690872263574d826f77bc565",
+        "sha256_in_prefix": "2969e17fb365c0cabfd66751965fde80c4a33809690872263574d826f77bc565",
+        "size_in_bytes": 14486
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/implementations.py",
+        "path_type": "hardlink",
+        "sha256": "d32213820cea28aa3c2dbf19c0fc76cc8bb8d789884317da9f78e67a77212079",
+        "sha256_in_prefix": "d32213820cea28aa3c2dbf19c0fc76cc8bb8d789884317da9f78e67a77212079",
+        "size_in_bytes": 12058
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/interfaces.py",
+        "path_type": "hardlink",
+        "sha256": "9ad427be6ec1836bb931065fdbf9e6c54c4a14200d0f0ed550e1c7bc4edc0613",
+        "sha256_in_prefix": "9ad427be6ec1836bb931065fdbf9e6c54c4a14200d0f0ed550e1c7bc4edc0613",
+        "size_in_bytes": 6082
+      },
+      {
+        "_path": "Lib/site-packages/grpc/beta/utilities.py",
+        "path_type": "hardlink",
+        "sha256": "22ad3a72b5152497ed04ebe997c254d550e03e6b2532a16d4d7b6b321b52c1c0",
+        "sha256_in_prefix": "22ad3a72b5152497ed04ebe997c254d550e03e6b2532a16d4d7b6b321b52c1c0",
+        "size_in_bytes": 4859
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e46da125f07451913b071d00526b7220f332116f694bffc2c7e2ef48bdd36764",
+        "sha256_in_prefix": "e46da125f07451913b071d00526b7220f332116f694bffc2c7e2ef48bdd36764",
+        "size_in_bytes": 4053
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c85a954ea109e5779e286201ff592502a1d471203e119ad4e181bb48265f5169",
+        "sha256_in_prefix": "c85a954ea109e5779e286201ff592502a1d471203e119ad4e181bb48265f5169",
+        "size_in_bytes": 4823
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/__pycache__/gevent.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b3f658dfff0f87f09a65c7587949c74443639596afa49cbe09c4777a4f49b3fc",
+        "sha256_in_prefix": "b3f658dfff0f87f09a65c7587949c74443639596afa49cbe09c4777a4f49b3fc",
+        "size_in_bytes": 730
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/__pycache__/session_cache.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c67dd87d19d98f36c72741ff9f26e14e7519bb308fb03debee9a6b59a6f2c2af",
+        "sha256_in_prefix": "c67dd87d19d98f36c72741ff9f26e14e7519bb308fb03debee9a6b59a6f2c2af",
+        "size_in_bytes": 1776
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/aio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "6c8c8374605b3478b917f907bf007238d8dce0cffbe2d872e77626043af564fa",
+        "sha256_in_prefix": "6c8c8374605b3478b917f907bf007238d8dce0cffbe2d872e77626043af564fa",
+        "size_in_bytes": 660
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/aio/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "543b1ec3130a1befb4ff0e8034a7e197769ab1924e6193e044d449f8eb91749c",
+        "sha256_in_prefix": "543b1ec3130a1befb4ff0e8034a7e197769ab1924e6193e044d449f8eb91749c",
+        "size_in_bytes": 265
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/gevent.py",
+        "path_type": "hardlink",
+        "sha256": "fd8024f5a1f63c2642a5a0a75bdb8663bed6db5df8d9d1169bcc0e540a53c7cf",
+        "sha256_in_prefix": "fd8024f5a1f63c2642a5a0a75bdb8663bed6db5df8d9d1169bcc0e540a53c7cf",
+        "size_in_bytes": 973
+      },
+      {
+        "_path": "Lib/site-packages/grpc/experimental/session_cache.py",
+        "path_type": "hardlink",
+        "sha256": "c006aebc3cf1bd30bafa9de331b3e74dcef2ef89e10ca4918dbd24b5f30f0a6f",
+        "sha256_in_prefix": "c006aebc3cf1bd30bafa9de331b3e74dcef2ef89e10ca4918dbd24b5f30f0a6f",
+        "size_in_bytes": 1533
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "55867dd6a2edfc0a122b115141678308ae00803c70eac89bb9a22d91e55d82f7",
+        "sha256_in_prefix": "55867dd6a2edfc0a122b115141678308ae00803c70eac89bb9a22d91e55d82f7",
+        "size_in_bytes": 153
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/common/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/common/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2dc789cb33ec7ad46f985f2333bfd54ec35e0abeeaa3e329dcbac9c297bc7b66",
+        "sha256_in_prefix": "2dc789cb33ec7ad46f985f2333bfd54ec35e0abeeaa3e329dcbac9c297bc7b66",
+        "size_in_bytes": 160
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/common/__pycache__/cardinality.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ea35191e9ea813cad8224883ec1e26b8d0df461629b6cb455e6d440553583221",
+        "sha256_in_prefix": "ea35191e9ea813cad8224883ec1e26b8d0df461629b6cb455e6d440553583221",
+        "size_in_bytes": 868
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/common/__pycache__/style.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "517d8a9d1fa8afb084f6720d64e1c5354798afb323a1557ad9aed91aae7dc522",
+        "sha256_in_prefix": "517d8a9d1fa8afb084f6720d64e1c5354798afb323a1557ad9aed91aae7dc522",
+        "size_in_bytes": 692
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/common/cardinality.py",
+        "path_type": "hardlink",
+        "sha256": "ca05adae38ec93e48e3cb1da7b2ebeede903db7421bb7938414366608d527155",
+        "sha256_in_prefix": "ca05adae38ec93e48e3cb1da7b2ebeede903db7421bb7938414366608d527155",
+        "size_in_bytes": 988
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/common/style.py",
+        "path_type": "hardlink",
+        "sha256": "5fdc0df9a7fc4fb5968457ddb6616476a3cde4f6e923c149b0a19d98f8af6805",
+        "sha256_in_prefix": "5fdc0df9a7fc4fb5968457ddb6616476a3cde4f6e923c149b0a19d98f8af6805",
+        "size_in_bytes": 824
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cb85cf46ca20ef6548eead403917316de211a1ffde8097f0184a96bd0596a526",
+        "sha256_in_prefix": "cb85cf46ca20ef6548eead403917316de211a1ffde8097f0184a96bd0596a526",
+        "size_in_bytes": 164
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__pycache__/abandonment.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "025e7cc4a1b9fab49dcd6d49f7a28d5ad5c79b1d4e1b3426a2aa29972eee3874",
+        "sha256_in_prefix": "025e7cc4a1b9fab49dcd6d49f7a28d5ad5c79b1d4e1b3426a2aa29972eee3874",
+        "size_in_bytes": 703
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__pycache__/callable_util.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c21eed830eeb0f1c1925d974a0b03c480bc5a3546e1d4ccd0a9a7aeeb6d14aac",
+        "sha256_in_prefix": "c21eed830eeb0f1c1925d974a0b03c480bc5a3546e1d4ccd0a9a7aeeb6d14aac",
+        "size_in_bytes": 4213
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__pycache__/future.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "97a70a864e48d2ae0d628fc37b35e5d428d713cb981983723ba7c170a179016e",
+        "sha256_in_prefix": "97a70a864e48d2ae0d628fc37b35e5d428d713cb981983723ba7c170a179016e",
+        "size_in_bytes": 8218
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__pycache__/logging_pool.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2418db1eb24ea0c28de4ccf39c398f42bf0aa63613d3b92d6c6f2faea528ac34",
+        "sha256_in_prefix": "2418db1eb24ea0c28de4ccf39c398f42bf0aa63613d3b92d6c6f2faea528ac34",
+        "size_in_bytes": 3361
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__pycache__/stream.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e5e30c576423cdaf96109e31fd4aad2a8d241eb6e5134db555d27756f4d7a79",
+        "sha256_in_prefix": "9e5e30c576423cdaf96109e31fd4aad2a8d241eb6e5134db555d27756f4d7a79",
+        "size_in_bytes": 1574
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/__pycache__/stream_util.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8b6ae934d0c51c4e03b08d0c162d675d9e1bc281d3ce54cf84204ce61d3fb6c9",
+        "sha256_in_prefix": "8b6ae934d0c51c4e03b08d0c162d675d9e1bc281d3ce54cf84204ce61d3fb6c9",
+        "size_in_bytes": 8799
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/abandonment.py",
+        "path_type": "hardlink",
+        "sha256": "005e18ef7e1b18855a5f408bf16f5769a3d8b8f51a72072204467d59be1fa460",
+        "sha256_in_prefix": "005e18ef7e1b18855a5f408bf16f5769a3d8b8f51a72072204467d59be1fa460",
+        "size_in_bytes": 878
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/callable_util.py",
+        "path_type": "hardlink",
+        "sha256": "71fc1c724cca7bd9a98efcfae24d54c71cf9b8ed553cfd91b061d43b10624ac0",
+        "sha256_in_prefix": "71fc1c724cca7bd9a98efcfae24d54c71cf9b8ed553cfd91b061d43b10624ac0",
+        "size_in_bytes": 3157
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/future.py",
+        "path_type": "hardlink",
+        "sha256": "763a1e36af96779fed93343017f65e2f59d8016289e6bc337a51a84cf751d4c1",
+        "sha256_in_prefix": "763a1e36af96779fed93343017f65e2f59d8016289e6bc337a51a84cf751d4c1",
+        "size_in_bytes": 8373
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/logging_pool.py",
+        "path_type": "hardlink",
+        "sha256": "0c0162a51f21585b58127b9cc1855afe16807e15ff85e319e00fc7b73b9808a1",
+        "sha256_in_prefix": "0c0162a51f21585b58127b9cc1855afe16807e15ff85e319e00fc7b73b9808a1",
+        "size_in_bytes": 2242
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/stream.py",
+        "path_type": "hardlink",
+        "sha256": "17a5d05090bcad3f9c8b26cfb473fb3d3325317368557cb39a747060aa2cd0cb",
+        "sha256_in_prefix": "17a5d05090bcad3f9c8b26cfb473fb3d3325317368557cb39a747060aa2cd0cb",
+        "size_in_bytes": 1377
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/foundation/stream_util.py",
+        "path_type": "hardlink",
+        "sha256": "8b9b0a292a915772ecb12e84c3ede854501ee881df897ce0cc280a6a5b3693f7",
+        "sha256_in_prefix": "8b9b0a292a915772ecb12e84c3ede854501ee881df897ce0cc280a6a5b3693f7",
+        "size_in_bytes": 4748
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0743e89b50e4e569a87739370fdeae47d8ea5c450ed182d8648e5c37e440ba1f",
+        "sha256_in_prefix": "0743e89b50e4e569a87739370fdeae47d8ea5c450ed182d8648e5c37e440ba1f",
+        "size_in_bytes": 164
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/base/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/base/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "081dc27d8b722222cfb6aa97fb7e781443bbfe19d8136e58ed0224e3341bedb6",
+        "sha256_in_prefix": "081dc27d8b722222cfb6aa97fb7e781443bbfe19d8136e58ed0224e3341bedb6",
+        "size_in_bytes": 169
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/base/__pycache__/base.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8747cb6a3d3bb87479220cd4a86e39d10d1bf1ee4e4d100c8916d565b1d39803",
+        "sha256_in_prefix": "8747cb6a3d3bb87479220cd4a86e39d10d1bf1ee4e4d100c8916d565b1d39803",
+        "size_in_bytes": 15634
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/base/__pycache__/utilities.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "41f59805c46cc6d555b51f7b0ede9606ea0104c748fa6294611feb0dbf5b2d25",
+        "sha256_in_prefix": "41f59805c46cc6d555b51f7b0ede9606ea0104c748fa6294611feb0dbf5b2d25",
+        "size_in_bytes": 2459
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/base/base.py",
+        "path_type": "hardlink",
+        "sha256": "6835be9c2540e1bac37376517ff6f5f8c399e09bfbb2cfc5e15ea321e26e8137",
+        "sha256_in_prefix": "6835be9c2540e1bac37376517ff6f5f8c399e09bfbb2cfc5e15ea321e26e8137",
+        "size_in_bytes": 12234
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/base/utilities.py",
+        "path_type": "hardlink",
+        "sha256": "6eebe50efdee94782c1787a3e83cd079ca0f197c1f315d9ec99ef494f3097cd0",
+        "sha256_in_prefix": "6eebe50efdee94782c1787a3e83cd079ca0f197c1f315d9ec99ef494f3097cd0",
+        "size_in_bytes": 2362
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/face/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "sha256_in_prefix": "c3792a480c9a6603fe5b4f3dd314782f859e04f1abb6c4024097b4154151d0ad",
+        "size_in_bytes": 577
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/face/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "62e0a7f948660a719fc1db3f15cd774271ebf04edebc4e57337f48d081e1380f",
+        "sha256_in_prefix": "62e0a7f948660a719fc1db3f15cd774271ebf04edebc4e57337f48d081e1380f",
+        "size_in_bytes": 169
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/face/__pycache__/face.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "22c58fb769daa0fbd1141c0f41cb230d6fc923cd0cf625a3ea2906d54e010987",
+        "sha256_in_prefix": "22c58fb769daa0fbd1141c0f41cb230d6fc923cd0cf625a3ea2906d54e010987",
+        "size_in_bytes": 46146
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/face/__pycache__/utilities.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b0ab63231054730f8f2c21b4980bdfe1b405ab7d87c1e9497e2dae90cad33b10",
+        "sha256_in_prefix": "b0ab63231054730f8f2c21b4980bdfe1b405ab7d87c1e9497e2dae90cad33b10",
+        "size_in_bytes": 6753
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/face/face.py",
+        "path_type": "hardlink",
+        "sha256": "386c80a5d8ec67c045f6736afb6b1de965ddf5b3e96ef8f88ef5eb19d26efa76",
+        "sha256_in_prefix": "386c80a5d8ec67c045f6736afb6b1de965ddf5b3e96ef8f88ef5eb19d26efa76",
+        "size_in_bytes": 39700
+      },
+      {
+        "_path": "Lib/site-packages/grpc/framework/interfaces/face/utilities.py",
+        "path_type": "hardlink",
+        "sha256": "8d1980995d215cf5dc3796ba560ece9416dc96d181e81d746d47e8aaa1c99947",
+        "sha256_in_prefix": "8d1980995d215cf5dc3796ba560ece9416dc96d181e81d746d47e8aaa1c99947",
+        "size_in_bytes": 6777
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e3470e77b4e2f74e382baf40c979d1c6a0e8a4567a35747f5cdf1f64b19431d6",
+        "sha256_in_prefix": "e3470e77b4e2f74e382baf40c979d1c6a0e8a4567a35747f5cdf1f64b19431d6",
+        "size_in_bytes": 3893
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "b1f14ca76ee50cf80d6da3daa28b431c5b865369a1f9f7eefe4070611eddef5c",
+        "sha256_in_prefix": "b1f14ca76ee50cf80d6da3daa28b431c5b865369a1f9f7eefe4070611eddef5c",
+        "size_in_bytes": 8795
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "6d50e9b38b4e6f49c799b314e2e2bb87d359b19266c93a9c45baef2b74d92d8e",
+        "sha256_in_prefix": "6d50e9b38b4e6f49c799b314e2e2bb87d359b19266c93a9c45baef2b74d92d8e",
+        "size_in_bytes": 102
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "54ad910aa6e14fa8e079c1a48d8c617dfcad295963643a497a8e9c63d7ccb860",
+        "sha256_in_prefix": "54ad910aa6e14fa8e079c1a48d8c617dfcad295963643a497a8e9c63d7ccb860",
+        "size_in_bytes": 100
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "590198e3f305f2c347fde64d637c65492bbef554db6c8364e149cd375e3797ee",
+        "sha256_in_prefix": "590198e3f305f2c347fde64d637c65492bbef554db6c8364e149cd375e3797ee",
+        "size_in_bytes": 29687
+      },
+      {
+        "_path": "Lib/site-packages/grpcio-1.78.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "78477626afda550169dfc6d65bc3dfc23cffe6289ba9e3854fedb35e53c0abff",
+        "sha256_in_prefix": "78477626afda550169dfc6d65bc3dfc23cffe6289ba9e3854fedb35e53c0abff",
+        "size_in_bytes": 5
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "4e204589efc7a42d9ee0750114cc2c8349784911ab2badc53ff79eb08e18575d",
+  "size": 732043,
+  "subdir": "win-64",
+  "timestamp": 1770755940000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/grpcio-1.78.0-py311ha1f0e13_0.conda",
+  "version": "1.78.0"
+}

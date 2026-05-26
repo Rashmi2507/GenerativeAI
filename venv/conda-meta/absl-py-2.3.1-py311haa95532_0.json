@@ -1,0 +1,473 @@
+{
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\rashm\\anaconda3\\pkgs\\absl-py-2.3.1-py311haa95532_0",
+  "files": [
+    "Lib/site-packages/absl/__init__.py",
+    "Lib/site-packages/absl/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/absl/__pycache__/app.cpython-311.pyc",
+    "Lib/site-packages/absl/__pycache__/command_name.cpython-311.pyc",
+    "Lib/site-packages/absl/app.py",
+    "Lib/site-packages/absl/app.pyi",
+    "Lib/site-packages/absl/command_name.py",
+    "Lib/site-packages/absl/flags/__init__.py",
+    "Lib/site-packages/absl/flags/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_argument_parser.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_defines.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_exceptions.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_flag.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_flagvalues.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_helpers.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_validators.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/_validators_classes.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/__pycache__/argparse_flags.cpython-311.pyc",
+    "Lib/site-packages/absl/flags/_argument_parser.py",
+    "Lib/site-packages/absl/flags/_defines.py",
+    "Lib/site-packages/absl/flags/_exceptions.py",
+    "Lib/site-packages/absl/flags/_flag.py",
+    "Lib/site-packages/absl/flags/_flagvalues.py",
+    "Lib/site-packages/absl/flags/_helpers.py",
+    "Lib/site-packages/absl/flags/_validators.py",
+    "Lib/site-packages/absl/flags/_validators_classes.py",
+    "Lib/site-packages/absl/flags/argparse_flags.py",
+    "Lib/site-packages/absl/logging/__init__.py",
+    "Lib/site-packages/absl/logging/__init__.pyi",
+    "Lib/site-packages/absl/logging/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/absl/logging/__pycache__/converter.cpython-311.pyc",
+    "Lib/site-packages/absl/logging/converter.py",
+    "Lib/site-packages/absl/py.typed",
+    "Lib/site-packages/absl/testing/__init__.py",
+    "Lib/site-packages/absl/testing/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/absl/testing/__pycache__/_bazelize_command.cpython-311.pyc",
+    "Lib/site-packages/absl/testing/__pycache__/_pretty_print_reporter.cpython-311.pyc",
+    "Lib/site-packages/absl/testing/__pycache__/absltest.cpython-311.pyc",
+    "Lib/site-packages/absl/testing/__pycache__/flagsaver.cpython-311.pyc",
+    "Lib/site-packages/absl/testing/__pycache__/parameterized.cpython-311.pyc",
+    "Lib/site-packages/absl/testing/__pycache__/xml_reporter.cpython-311.pyc",
+    "Lib/site-packages/absl/testing/_bazelize_command.py",
+    "Lib/site-packages/absl/testing/_pretty_print_reporter.py",
+    "Lib/site-packages/absl/testing/absltest.py",
+    "Lib/site-packages/absl/testing/flagsaver.py",
+    "Lib/site-packages/absl/testing/parameterized.py",
+    "Lib/site-packages/absl/testing/xml_reporter.py",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/INSTALLER",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/METADATA",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/RECORD",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/REQUESTED",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/WHEEL",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/direct_url.json",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/licenses/AUTHORS",
+    "Lib/site-packages/absl_py-2.3.1.dist-info/licenses/LICENSE"
+  ],
+  "fn": "absl-py-2.3.1-py311haa95532_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\rashm\\anaconda3\\pkgs\\absl-py-2.3.1-py311haa95532_0",
+    "type": 1
+  },
+  "md5": "f5c30ce15237217077b134349fcef3d0",
+  "name": "absl-py",
+  "package_tarball_full_path": "C:\\Users\\rashm\\anaconda3\\pkgs\\absl-py-2.3.1-py311haa95532_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/absl/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f622793f09e8621d76ced71e71c8c3d896e74afc7a77625512512eae7f5ca899",
+        "sha256_in_prefix": "f622793f09e8621d76ced71e71c8c3d896e74afc7a77625512512eae7f5ca899",
+        "size_in_bytes": 607
+      },
+      {
+        "_path": "Lib/site-packages/absl/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c07034b26c98f01053a0e0f7963f406ba020e135b6fecedca22d0c484d7f996d",
+        "sha256_in_prefix": "c07034b26c98f01053a0e0f7963f406ba020e135b6fecedca22d0c484d7f996d",
+        "size_in_bytes": 165
+      },
+      {
+        "_path": "Lib/site-packages/absl/__pycache__/app.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dcb6c2c804ac1921267642df66a68048be70c450813f004813fa39d7dfc2f07e",
+        "sha256_in_prefix": "dcb6c2c804ac1921267642df66a68048be70c450813f004813fa39d7dfc2f07e",
+        "size_in_bytes": 21039
+      },
+      {
+        "_path": "Lib/site-packages/absl/__pycache__/command_name.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "601b1a6d92b626f3d9e5835195c6a1bcf3c16e43fe5825477c57849c78bbea62",
+        "sha256_in_prefix": "601b1a6d92b626f3d9e5835195c6a1bcf3c16e43fe5825477c57849c78bbea62",
+        "size_in_bytes": 2669
+      },
+      {
+        "_path": "Lib/site-packages/absl/app.py",
+        "path_type": "hardlink",
+        "sha256": "d162698cb698720717b65f4d4e7fa2e634847c0a3078c83849701e9765cb1746",
+        "sha256_in_prefix": "d162698cb698720717b65f4d4e7fa2e634847c0a3078c83849701e9765cb1746",
+        "size_in_bytes": 15360
+      },
+      {
+        "_path": "Lib/site-packages/absl/app.pyi",
+        "path_type": "hardlink",
+        "sha256": "35d461d0e06a5872a77378448dd2dab292ddbba6831e7dd73f7eb464f65e404f",
+        "sha256_in_prefix": "35d461d0e06a5872a77378448dd2dab292ddbba6831e7dd73f7eb464f65e404f",
+        "size_in_bytes": 1885
+      },
+      {
+        "_path": "Lib/site-packages/absl/command_name.py",
+        "path_type": "hardlink",
+        "sha256": "1605943079a55f4c90c44b8c3d7c45c67e5ac9659948b07472af15c77eb54e95",
+        "sha256_in_prefix": "1605943079a55f4c90c44b8c3d7c45c67e5ac9659948b07472af15c77eb54e95",
+        "size_in_bytes": 2283
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "9ffb8b7922bed79ff50ca2dbd305e2be6b7a03cc6f0030c2f3b0f5ca825da955",
+        "sha256_in_prefix": "9ffb8b7922bed79ff50ca2dbd305e2be6b7a03cc6f0030c2f3b0f5ca825da955",
+        "size_in_bytes": 7665
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8beb79db3de97ed45541da532305a83bed527bb7d49a3e9a087710283e846edf",
+        "sha256_in_prefix": "8beb79db3de97ed45541da532305a83bed527bb7d49a3e9a087710283e846edf",
+        "size_in_bytes": 4998
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_argument_parser.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dbc55f1ea03046aec0d8c06cbc718f8d0fe08c8bb57f8b07e1d5040b2331e448",
+        "sha256_in_prefix": "dbc55f1ea03046aec0d8c06cbc718f8d0fe08c8bb57f8b07e1d5040b2331e448",
+        "size_in_bytes": 34881
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_defines.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bb6eb2b05f68b19d25b3fd27b398715dedb2d6c7629170c45bb0b6892f825bc9",
+        "sha256_in_prefix": "bb6eb2b05f68b19d25b3fd27b398715dedb2d6c7629170c45bb0b6892f825bc9",
+        "size_in_bytes": 55895
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_exceptions.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5548be8bc55308b86781d5b4e0b03253c4f3a053657a0c19c5a0838000abe49f",
+        "sha256_in_prefix": "5548be8bc55308b86781d5b4e0b03253c4f3a053657a0c19c5a0838000abe49f",
+        "size_in_bytes": 5188
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_flag.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e647fbef261e7808ec91043de26eb2635408db7f68fe9c6780686f7d2e8a1cd0",
+        "sha256_in_prefix": "e647fbef261e7808ec91043de26eb2635408db7f68fe9c6780686f7d2e8a1cd0",
+        "size_in_bytes": 28475
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_flagvalues.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "124ac99e5c3108ac58a189cdb4f9f7e7416051f6a724275af61a396054991f8d",
+        "sha256_in_prefix": "124ac99e5c3108ac58a189cdb4f9f7e7416051f6a724275af61a396054991f8d",
+        "size_in_bytes": 67773
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_helpers.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "90284586f4da01f542e2f97222ccc2c979bf77c45ddf8a667299bab2010c0cfc",
+        "sha256_in_prefix": "90284586f4da01f542e2f97222ccc2c979bf77c45ddf8a667299bab2010c0cfc",
+        "size_in_bytes": 16173
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_validators.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b89dff399b596caebb765b230ff4e37d18bb8a110e39a06653df004561e7386b",
+        "sha256_in_prefix": "b89dff399b596caebb765b230ff4e37d18bb8a110e39a06653df004561e7386b",
+        "size_in_bytes": 16070
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/_validators_classes.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "47ec53afeba3518f208448925a5026d58037593bc5f33bf75adb49d140ef6a27",
+        "sha256_in_prefix": "47ec53afeba3518f208448925a5026d58037593bc5f33bf75adb49d140ef6a27",
+        "size_in_bytes": 8327
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/__pycache__/argparse_flags.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1208402ecba948f9cd641c50cd3d0c93901662c053a402555b197d6bf4e9eb2c",
+        "sha256_in_prefix": "1208402ecba948f9cd641c50cd3d0c93901662c053a402555b197d6bf4e9eb2c",
+        "size_in_bytes": 16350
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_argument_parser.py",
+        "path_type": "hardlink",
+        "sha256": "6abce41c0dc26cf25d27b762a94cac91da1a2ed2adf008a3d44642547fea2475",
+        "sha256_in_prefix": "6abce41c0dc26cf25d27b762a94cac91da1a2ed2adf008a3d44642547fea2475",
+        "size_in_bytes": 20629
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_defines.py",
+        "path_type": "hardlink",
+        "sha256": "3402b8f3d346bf760cbdb623d89ce5eaaf3d1e602d98c23ae5d8b52ff44aed71",
+        "sha256_in_prefix": "3402b8f3d346bf760cbdb623d89ce5eaaf3d1e602d98c23ae5d8b52ff44aed71",
+        "size_in_bytes": 52895
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "159ce5ce1be48ea3c8993c57a9b4b5a523d82abfd3bed39de5e965be88952c32",
+        "sha256_in_prefix": "159ce5ce1be48ea3c8993c57a9b4b5a523d82abfd3bed39de5e965be88952c32",
+        "size_in_bytes": 3619
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_flag.py",
+        "path_type": "hardlink",
+        "sha256": "99d30916494a41d0a2f56b163ef5259814684362003d6d19d250c82a3d0bb31f",
+        "sha256_in_prefix": "99d30916494a41d0a2f56b163ef5259814684362003d6d19d250c82a3d0bb31f",
+        "size_in_bytes": 20079
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_flagvalues.py",
+        "path_type": "hardlink",
+        "sha256": "706cccb16c6d86a1987e911245e4522425e3a51ba3a2c4a64d3f9e7c95b709b4",
+        "sha256_in_prefix": "706cccb16c6d86a1987e911245e4522425e3a51ba3a2c4a64d3f9e7c95b709b4",
+        "size_in_bytes": 54364
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "3076e0b5191b369567aebeff342764162ff1defa106bed7e6f2a6ab2e9c70891",
+        "sha256_in_prefix": "3076e0b5191b369567aebeff342764162ff1defa106bed7e6f2a6ab2e9c70891",
+        "size_in_bytes": 14154
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_validators.py",
+        "path_type": "hardlink",
+        "sha256": "55cb09b59ce886588dc6c23def8344098a5ea330fcaecc073475e082b43804ba",
+        "sha256_in_prefix": "55cb09b59ce886588dc6c23def8344098a5ea330fcaecc073475e082b43804ba",
+        "size_in_bytes": 14140
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/_validators_classes.py",
+        "path_type": "hardlink",
+        "sha256": "3c6516cceeefdf03ce1dbf6578828acebcb7abea4f78a0a8301fceee9acb7676",
+        "sha256_in_prefix": "3c6516cceeefdf03ce1dbf6578828acebcb7abea4f78a0a8301fceee9acb7676",
+        "size_in_bytes": 6093
+      },
+      {
+        "_path": "Lib/site-packages/absl/flags/argparse_flags.py",
+        "path_type": "hardlink",
+        "sha256": "bac26e760329cb73fa56fabbf8b98935ad918f7ca01ccde1c034c677599b0337",
+        "sha256_in_prefix": "bac26e760329cb73fa56fabbf8b98935ad918f7ca01ccde1c034c677599b0337",
+        "size_in_bytes": 14386
+      },
+      {
+        "_path": "Lib/site-packages/absl/logging/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5e972626b144cc32b68964e5983c2d35249c4a21a235e74589b5ae5b4b5631b9",
+        "sha256_in_prefix": "5e972626b144cc32b68964e5983c2d35249c4a21a235e74589b5ae5b4b5631b9",
+        "size_in_bytes": 43583
+      },
+      {
+        "_path": "Lib/site-packages/absl/logging/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "dfd10404e1ffac0c83409a70ca2b68dafa3820064ff619f0dfec170bf1ae96f7",
+        "sha256_in_prefix": "dfd10404e1ffac0c83409a70ca2b68dafa3820064ff619f0dfec170bf1ae96f7",
+        "size_in_bytes": 5925
+      },
+      {
+        "_path": "Lib/site-packages/absl/logging/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4955809b7cafa19c188fae999040b802c7a9671403b8bb9f8b3cb7e1292ba687",
+        "sha256_in_prefix": "4955809b7cafa19c188fae999040b802c7a9671403b8bb9f8b3cb7e1292ba687",
+        "size_in_bytes": 57696
+      },
+      {
+        "_path": "Lib/site-packages/absl/logging/__pycache__/converter.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6eed54f69203751605e9033d1279fb01537b519121404d0be7baf53b6bb97e03",
+        "sha256_in_prefix": "6eed54f69203751605e9033d1279fb01537b519121404d0be7baf53b6bb97e03",
+        "size_in_bytes": 6558
+      },
+      {
+        "_path": "Lib/site-packages/absl/logging/converter.py",
+        "path_type": "hardlink",
+        "sha256": "e9e07299fbfd50d9288340466ade073d69710bfa12aaf1dc438ea39d276d68c8",
+        "sha256_in_prefix": "e9e07299fbfd50d9288340466ade073d69710bfa12aaf1dc438ea39d276d68c8",
+        "size_in_bytes": 6323
+      },
+      {
+        "_path": "Lib/site-packages/absl/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "edc339eecc24d93d47739c319adf89a5c691eb17dd3c9c8bfe5c91aa0383bee3",
+        "sha256_in_prefix": "edc339eecc24d93d47739c319adf89a5c691eb17dd3c9c8bfe5c91aa0383bee3",
+        "size_in_bytes": 584
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f6be23fe792fd38d0c5738c7ff5e8a1a28bf2b2b0072bd3b3d017ac0f4035b2a",
+        "sha256_in_prefix": "f6be23fe792fd38d0c5738c7ff5e8a1a28bf2b2b0072bd3b3d017ac0f4035b2a",
+        "size_in_bytes": 151
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__pycache__/_bazelize_command.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c9cc91b04d97140fe7594487c8f1dbe81e67d0dcc5e13fc56c04c7ebd6a3c4ed",
+        "sha256_in_prefix": "c9cc91b04d97140fe7594487c8f1dbe81e67d0dcc5e13fc56c04c7ebd6a3c4ed",
+        "size_in_bytes": 2606
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__pycache__/_pretty_print_reporter.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "afea918a5177ee43c6f8696e084ede2491ace972207f7f1595fee7f861fce217",
+        "sha256_in_prefix": "afea918a5177ee43c6f8696e084ede2491ace972207f7f1595fee7f861fce217",
+        "size_in_bytes": 5566
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__pycache__/absltest.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "65c2d1c7fe11065079e7ed6ee028fad6d862c04df28b6d0874e2eedafed61d16",
+        "sha256_in_prefix": "65c2d1c7fe11065079e7ed6ee028fad6d862c04df28b6d0874e2eedafed61d16",
+        "size_in_bytes": 136576
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__pycache__/flagsaver.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "29d16dba3fab59a03a61bccd459a6f9cfb0f174c79387d496e377e2e98bbeeba",
+        "sha256_in_prefix": "29d16dba3fab59a03a61bccd459a6f9cfb0f174c79387d496e377e2e98bbeeba",
+        "size_in_bytes": 17597
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__pycache__/parameterized.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1a388ef94dfa9f7a80ea2dfe7d6b76bfc1f6f1ab9f6c6c1f2c4efe2c0c7b9d47",
+        "sha256_in_prefix": "1a388ef94dfa9f7a80ea2dfe7d6b76bfc1f6f1ab9f6c6c1f2c4efe2c0c7b9d47",
+        "size_in_bytes": 32709
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/__pycache__/xml_reporter.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "73d2a294dd837f83a5505d2fd817e2ab991787a5963680c5d4c7885b0b859aab",
+        "sha256_in_prefix": "73d2a294dd837f83a5505d2fd817e2ab991787a5963680c5d4c7885b0b859aab",
+        "size_in_bytes": 30687
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/_bazelize_command.py",
+        "path_type": "hardlink",
+        "sha256": "aa98a8574da59f6b01049f647651e03692a4f3fc31773da124629b1ba11664c2",
+        "sha256_in_prefix": "aa98a8574da59f6b01049f647651e03692a4f3fc31773da124629b1ba11664c2",
+        "size_in_bytes": 2287
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/_pretty_print_reporter.py",
+        "path_type": "hardlink",
+        "sha256": "3d987d35749705b5c38b414e93e04e9a9b1ef0b5daf7612bd7ab60c8146880cb",
+        "sha256_in_prefix": "3d987d35749705b5c38b414e93e04e9a9b1ef0b5daf7612bd7ab60c8146880cb",
+        "size_in_bytes": 3065
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/absltest.py",
+        "path_type": "hardlink",
+        "sha256": "3d6e1ce125653943d2bc52216b28a6258d8b11b27b040a23a1beaef52054adc9",
+        "sha256_in_prefix": "3d6e1ce125653943d2bc52216b28a6258d8b11b27b040a23a1beaef52054adc9",
+        "size_in_bytes": 105675
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/flagsaver.py",
+        "path_type": "hardlink",
+        "sha256": "1c85b31726b2cbe3daf13a9301717b06d1d0eecf5493af0a13c015540334a34c",
+        "sha256_in_prefix": "1c85b31726b2cbe3daf13a9301717b06d1d0eecf5493af0a13c015540334a34c",
+        "size_in_bytes": 13346
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/parameterized.py",
+        "path_type": "hardlink",
+        "sha256": "4e94e55935178e29067940c4e39020b9bbe7987b0f6c5363fb052d0304fe7ba1",
+        "sha256_in_prefix": "4e94e55935178e29067940c4e39020b9bbe7987b0f6c5363fb052d0304fe7ba1",
+        "size_in_bytes": 27817
+      },
+      {
+        "_path": "Lib/site-packages/absl/testing/xml_reporter.py",
+        "path_type": "hardlink",
+        "sha256": "60590ced244e5bc69ea020a7f08b0667872a5eee31f0cc0bd68378dbe3ad3ca2",
+        "sha256_in_prefix": "60590ced244e5bc69ea020a7f08b0667872a5eee31f0cc0bd68378dbe3ad3ca2",
+        "size_in_bytes": 21430
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "d87652db8be4987c3b190a9459c0c4fc57555e35b5760552ee958f75627962f8",
+        "sha256_in_prefix": "d87652db8be4987c3b190a9459c0c4fc57555e35b5760552ee958f75627962f8",
+        "size_in_bytes": 3331
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "5937078c6d4d50be87e941ff5dc43228627fd52da4237ca70448dfed8b040b72",
+        "sha256_in_prefix": "5937078c6d4d50be87e941ff5dc43228627fd52da4237ca70448dfed8b040b72",
+        "size_in_bytes": 3919
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724",
+        "sha256_in_prefix": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724",
+        "size_in_bytes": 87
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "67c430d176861808e9f67be32a1f406eb3a1b655e2674d0077b80aeb396d732e",
+        "sha256_in_prefix": "67c430d176861808e9f67be32a1f406eb3a1b655e2674d0077b80aeb396d732e",
+        "size_in_bytes": 97
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/licenses/AUTHORS",
+        "path_type": "hardlink",
+        "sha256": "6282ee76cca569083b5b998b9f816ba1032e127b8dc7c46942b86477fc6fbfa5",
+        "sha256_in_prefix": "6282ee76cca569083b5b998b9f816ba1032e127b8dc7c46942b86477fc6fbfa5",
+        "size_in_bytes": 296
+      },
+      {
+        "_path": "Lib/site-packages/absl_py-2.3.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "3c6174994bfdfbd2cd158622d461c16d355f43c3c6705d7f28e579410e466ffe",
+  "size": 446670,
+  "subdir": "win-64",
+  "timestamp": 1767984672000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/absl-py-2.3.1-py311haa95532_0.conda",
+  "version": "2.3.1"
+}

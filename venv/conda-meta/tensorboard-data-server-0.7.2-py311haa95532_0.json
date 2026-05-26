@@ -1,0 +1,105 @@
+{
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\rashm\\anaconda3\\pkgs\\tensorboard-data-server-0.7.2-py311haa95532_0",
+  "files": [
+    "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/INSTALLER",
+    "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/METADATA",
+    "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/RECORD",
+    "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/REQUESTED",
+    "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/WHEEL",
+    "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/direct_url.json",
+    "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/top_level.txt",
+    "Lib/site-packages/tensorboard_data_server/__init__.py",
+    "Lib/site-packages/tensorboard_data_server/__pycache__/__init__.cpython-311.pyc"
+  ],
+  "fn": "tensorboard-data-server-0.7.2-py311haa95532_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\rashm\\anaconda3\\pkgs\\tensorboard-data-server-0.7.2-py311haa95532_0",
+    "type": 1
+  },
+  "md5": "99d28cb49700eae55cf1078d9b004b30",
+  "name": "tensorboard-data-server",
+  "package_tarball_full_path": "C:\\Users\\rashm\\anaconda3\\pkgs\\tensorboard-data-server-0.7.2-py311haa95532_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "fc601a5ff119547dac0b4cef43d575d49dfddd83c1cc5bbdecb7d9bb4343fd15",
+        "sha256_in_prefix": "fc601a5ff119547dac0b4cef43d575d49dfddd83c1cc5bbdecb7d9bb4343fd15",
+        "size_in_bytes": 1338
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "0b9e0a0fb2733de1c2a7cf92d1e1141294712d999a6d2a35136816d516fe7fb6",
+        "sha256_in_prefix": "0b9e0a0fb2733de1c2a7cf92d1e1141294712d999a6d2a35136816d516fe7fb6",
+        "size_in_bytes": 843
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9",
+        "sha256_in_prefix": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "a8b53529d1cbb3ac76849e716432f93c2d1874ad240cfc0c316e63cbd4903137",
+        "sha256_in_prefix": "a8b53529d1cbb3ac76849e716432f93c2d1874ad240cfc0c316e63cbd4903137",
+        "size_in_bytes": 335
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server-0.7.2.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "c5515f6aae4129ae4cce6731d57e365051d8f2f1cae8a5a6ba35697395651e00",
+        "sha256_in_prefix": "c5515f6aae4129ae4cce6731d57e365051d8f2f1cae8a5a6ba35697395651e00",
+        "size_in_bytes": 24
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "78204e97bfc44e702a8903915f7f63476befb49ff0742f030718286ee6f8fa33",
+        "sha256_in_prefix": "78204e97bfc44e702a8903915f7f63476befb49ff0742f030718286ee6f8fa33",
+        "size_in_bytes": 1250
+      },
+      {
+        "_path": "Lib/site-packages/tensorboard_data_server/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f1e9cc3d2f446ea1f558092023321681490e230786eb5435b1d0913c46a49c34",
+        "sha256_in_prefix": "f1e9cc3d2f446ea1f558092023321681490e230786eb5435b1d0913c46a49c34",
+        "size_in_bytes": 924
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "715b98bc0c1148714ceb10b6b35eafee7d83344463671839a7942f752027f5f9",
+  "size": 16616,
+  "subdir": "win-64",
+  "timestamp": 1775748873000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/tensorboard-data-server-0.7.2-py311haa95532_0.conda",
+  "version": "0.7.2"
+}

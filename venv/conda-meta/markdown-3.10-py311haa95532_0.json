@@ -1,0 +1,649 @@
+{
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\rashm\\anaconda3\\pkgs\\markdown-3.10-py311haa95532_0",
+  "files": [
+    "Lib/site-packages/markdown-3.10.dist-info/INSTALLER",
+    "Lib/site-packages/markdown-3.10.dist-info/METADATA",
+    "Lib/site-packages/markdown-3.10.dist-info/RECORD",
+    "Lib/site-packages/markdown-3.10.dist-info/REQUESTED",
+    "Lib/site-packages/markdown-3.10.dist-info/WHEEL",
+    "Lib/site-packages/markdown-3.10.dist-info/direct_url.json",
+    "Lib/site-packages/markdown-3.10.dist-info/entry_points.txt",
+    "Lib/site-packages/markdown-3.10.dist-info/licenses/LICENSE.md",
+    "Lib/site-packages/markdown-3.10.dist-info/top_level.txt",
+    "Lib/site-packages/markdown/__init__.py",
+    "Lib/site-packages/markdown/__main__.py",
+    "Lib/site-packages/markdown/__meta__.py",
+    "Lib/site-packages/markdown/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/__main__.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/__meta__.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/blockparser.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/blockprocessors.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/core.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/htmlparser.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/inlinepatterns.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/postprocessors.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/preprocessors.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/serializers.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/test_tools.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/treeprocessors.cpython-311.pyc",
+    "Lib/site-packages/markdown/__pycache__/util.cpython-311.pyc",
+    "Lib/site-packages/markdown/blockparser.py",
+    "Lib/site-packages/markdown/blockprocessors.py",
+    "Lib/site-packages/markdown/core.py",
+    "Lib/site-packages/markdown/extensions/__init__.py",
+    "Lib/site-packages/markdown/extensions/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/abbr.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/admonition.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/attr_list.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/codehilite.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/def_list.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/extra.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/fenced_code.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/footnotes.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/legacy_attrs.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/legacy_em.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/md_in_html.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/meta.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/nl2br.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/sane_lists.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/smarty.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/tables.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/toc.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/__pycache__/wikilinks.cpython-311.pyc",
+    "Lib/site-packages/markdown/extensions/abbr.py",
+    "Lib/site-packages/markdown/extensions/admonition.py",
+    "Lib/site-packages/markdown/extensions/attr_list.py",
+    "Lib/site-packages/markdown/extensions/codehilite.py",
+    "Lib/site-packages/markdown/extensions/def_list.py",
+    "Lib/site-packages/markdown/extensions/extra.py",
+    "Lib/site-packages/markdown/extensions/fenced_code.py",
+    "Lib/site-packages/markdown/extensions/footnotes.py",
+    "Lib/site-packages/markdown/extensions/legacy_attrs.py",
+    "Lib/site-packages/markdown/extensions/legacy_em.py",
+    "Lib/site-packages/markdown/extensions/md_in_html.py",
+    "Lib/site-packages/markdown/extensions/meta.py",
+    "Lib/site-packages/markdown/extensions/nl2br.py",
+    "Lib/site-packages/markdown/extensions/sane_lists.py",
+    "Lib/site-packages/markdown/extensions/smarty.py",
+    "Lib/site-packages/markdown/extensions/tables.py",
+    "Lib/site-packages/markdown/extensions/toc.py",
+    "Lib/site-packages/markdown/extensions/wikilinks.py",
+    "Lib/site-packages/markdown/htmlparser.py",
+    "Lib/site-packages/markdown/inlinepatterns.py",
+    "Lib/site-packages/markdown/postprocessors.py",
+    "Lib/site-packages/markdown/preprocessors.py",
+    "Lib/site-packages/markdown/serializers.py",
+    "Lib/site-packages/markdown/test_tools.py",
+    "Lib/site-packages/markdown/treeprocessors.py",
+    "Lib/site-packages/markdown/util.py",
+    "Scripts/markdown_py-script.py",
+    "Scripts/markdown_py.exe"
+  ],
+  "fn": "markdown-3.10-py311haa95532_0.conda",
+  "license": "BSD-3-Clause",
+  "link": {
+    "source": "C:\\Users\\rashm\\anaconda3\\pkgs\\markdown-3.10-py311haa95532_0",
+    "type": 1
+  },
+  "md5": "08e2c3389ef320d363b5e0e563374761",
+  "name": "markdown",
+  "package_tarball_full_path": "C:\\Users\\rashm\\anaconda3\\pkgs\\markdown-3.10-py311haa95532_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "66858dcf53fcffa409f59cb42254b90003e5e563e1e7b0f4cfc8def8f31157b4",
+        "sha256_in_prefix": "66858dcf53fcffa409f59cb42254b90003e5e563e1e7b0f4cfc8def8f31157b4",
+        "size_in_bytes": 5172
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "10b474ca4ee27887714558cab5cdcecd72a80f764855f153bf51a54ef9209f57",
+        "sha256_in_prefix": "10b474ca4ee27887714558cab5cdcecd72a80f764855f153bf51a54ef9209f57",
+        "size_in_bytes": 5536
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "0fa0b095be1dbc283a5ba5424811ede30ff63a30ed776646cfecfaf99209d820",
+        "sha256_in_prefix": "0fa0b095be1dbc283a5ba5424811ede30ff63a30ed776646cfecfaf99209d820",
+        "size_in_bytes": 98
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "94c1328a203f659c9f3c20650ef88197e4a253471fa1eb842a9c31c37eb5b0a4",
+        "sha256_in_prefix": "94c1328a203f659c9f3c20650ef88197e4a253471fa1eb842a9c31c37eb5b0a4",
+        "size_in_bytes": 1102
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/licenses/LICENSE.md",
+        "path_type": "hardlink",
+        "sha256": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca",
+        "sha256_in_prefix": "7ba4eb6d10b32b2d11dce13821340351cdbbb30ba8ccc67841db2ffd86e79aca",
+        "size_in_bytes": 1650
+      },
+      {
+        "_path": "Lib/site-packages/markdown-3.10.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "200c6cf31eb5f115e81f5b82a9e2cbc57b0379f26f13f98889baff338b0e9729",
+        "sha256_in_prefix": "200c6cf31eb5f115e81f5b82a9e2cbc57b0379f26f13f98889baff338b0e9729",
+        "size_in_bytes": 9
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "75fcf0c1da46f4bf102c43c1a4b14f207c7f04dd39e9a657a7dc5989f4f16085",
+        "sha256_in_prefix": "75fcf0c1da46f4bf102c43c1a4b14f207c7f04dd39e9a657a7dc5989f4f16085",
+        "size_in_bytes": 1777
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "624e4ad0b779374b45f49fd0d190bbce85a54800589e92aa0c02e04f2758e995",
+        "sha256_in_prefix": "624e4ad0b779374b45f49fd0d190bbce85a54800589e92aa0c02e04f2758e995",
+        "size_in_bytes": 5838
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__meta__.py",
+        "path_type": "hardlink",
+        "sha256": "1b2e0b01de0b3086440604cd08e165e375075c5f7ae45a4547ab3692393d835a",
+        "sha256_in_prefix": "1b2e0b01de0b3086440604cd08e165e375075c5f7ae45a4547ab3692393d835a",
+        "size_in_bytes": 1713
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "94cbe35131070a683a36083bf78eda391cefa01f73385cb4d432ad916884e4bb",
+        "sha256_in_prefix": "94cbe35131070a683a36083bf78eda391cefa01f73385cb4d432ad916884e4bb",
+        "size_in_bytes": 1224
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6141e7680bccdfc4d465eaaf39c374c2bf6b9f545b1a15f728214f3bb239f8aa",
+        "sha256_in_prefix": "6141e7680bccdfc4d465eaaf39c374c2bf6b9f545b1a15f728214f3bb239f8aa",
+        "size_in_bytes": 5830
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/__meta__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2f5134daf33d37f401103b7bf14844d9c8a2ddc4b3774199c733991755787d04",
+        "sha256_in_prefix": "2f5134daf33d37f401103b7bf14844d9c8a2ddc4b3774199c733991755787d04",
+        "size_in_bytes": 1264
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/blockparser.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b5a5ddcb51d7c4f3e52e17e0ea0678a2507cecfaa9bc4e3d15dc9ca4cb90c223",
+        "sha256_in_prefix": "b5a5ddcb51d7c4f3e52e17e0ea0678a2507cecfaa9bc4e3d15dc9ca4cb90c223",
+        "size_in_bytes": 6960
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/blockprocessors.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1f50b7663e14f30858dd658d45c1fc3d4064dd3e8372f3dffc088b5c6ea8ae10",
+        "sha256_in_prefix": "1f50b7663e14f30858dd658d45c1fc3d4064dd3e8372f3dffc088b5c6ea8ae10",
+        "size_in_bytes": 34040
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/core.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f1b3554deb5c3e2972e94aac4434f4d77ce2e2d366517ea07d5df5c92e7fc6d2",
+        "sha256_in_prefix": "f1b3554deb5c3e2972e94aac4434f4d77ce2e2d366517ea07d5df5c92e7fc6d2",
+        "size_in_bytes": 23854
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/htmlparser.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a7f94c0c501bc90bbfa554368f46f6fddbda5eaf03d51467b79098f1a31cbe97",
+        "sha256_in_prefix": "a7f94c0c501bc90bbfa554368f46f6fddbda5eaf03d51467b79098f1a31cbe97",
+        "size_in_bytes": 21422
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/inlinepatterns.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2255b0f82ea99f5e30783ee0722d5d28e377daa172e33418ad16ca2b9c145c91",
+        "sha256_in_prefix": "2255b0f82ea99f5e30783ee0722d5d28e377daa172e33418ad16ca2b9c145c91",
+        "size_in_bytes": 50980
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/postprocessors.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e13182f58571e6480679248db53c836eede59a9c3d1c76bb6625ff6fb2265335",
+        "sha256_in_prefix": "e13182f58571e6480679248db53c836eede59a9c3d1c76bb6625ff6fb2265335",
+        "size_in_bytes": 6957
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/preprocessors.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b00626b7c18dd7157b115a1d283cddf0397e7fe18f9bae4f37011ccfa0bfcda7",
+        "sha256_in_prefix": "b00626b7c18dd7157b115a1d283cddf0397e7fe18f9bae4f37011ccfa0bfcda7",
+        "size_in_bytes": 4514
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/serializers.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f1941b5219c5b2e6256245fdda81aa0a9e8165fceaec3be6a4499df55407250",
+        "sha256_in_prefix": "5f1941b5219c5b2e6256245fdda81aa0a9e8165fceaec3be6a4499df55407250",
+        "size_in_bytes": 7435
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/test_tools.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1f2750a5cec36485bee8e29cb4cec7b6cdb2962a62d97bae75725b1ae652751e",
+        "sha256_in_prefix": "1f2750a5cec36485bee8e29cb4cec7b6cdb2962a62d97bae75725b1ae652751e",
+        "size_in_bytes": 11716
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/treeprocessors.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4841fdefd00d94615395db28dd35e00930c23d2df43270e525d521784c3248de",
+        "sha256_in_prefix": "4841fdefd00d94615395db28dd35e00930c23d2df43270e525d521784c3248de",
+        "size_in_bytes": 22856
+      },
+      {
+        "_path": "Lib/site-packages/markdown/__pycache__/util.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9c323bd8008092acf684464b98895b0dd186801feebc9c1d968c128e06317585",
+        "sha256_in_prefix": "9c323bd8008092acf684464b98895b0dd186801feebc9c1d968c128e06317585",
+        "size_in_bytes": 18010
+      },
+      {
+        "_path": "Lib/site-packages/markdown/blockparser.py",
+        "path_type": "hardlink",
+        "sha256": "8f80902265698aaee0f69cfcc02c6fcd3eb55ff4f68920235eea47264f0fdde0",
+        "sha256_in_prefix": "8f80902265698aaee0f69cfcc02c6fcd3eb55ff4f68920235eea47264f0fdde0",
+        "size_in_bytes": 5728
+      },
+      {
+        "_path": "Lib/site-packages/markdown/blockprocessors.py",
+        "path_type": "hardlink",
+        "sha256": "928639aeaf038b1cc108772abaf649a7ac76258c811a3af0c4c58d66177a0f65",
+        "sha256_in_prefix": "928639aeaf038b1cc108772abaf649a7ac76258c811a3af0c4c58d66177a0f65",
+        "size_in_bytes": 27013
+      },
+      {
+        "_path": "Lib/site-packages/markdown/core.py",
+        "path_type": "hardlink",
+        "sha256": "b31c6908bbaa4b4f53ac87b378e3324728f7e0a13efcbf9997c9830616df4201",
+        "sha256_in_prefix": "b31c6908bbaa4b4f53ac87b378e3324728f7e0a13efcbf9997c9830616df4201",
+        "size_in_bytes": 21328
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f73d6486c74a095ae6ac9ff619fc6d3c07630f717231ee6f842ef098ce0ef66d",
+        "sha256_in_prefix": "f73d6486c74a095ae6ac9ff619fc6d3c07630f717231ee6f842ef098ce0ef66d",
+        "size_in_bytes": 4822
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cd3ea586f81cf5a195f63f141394e4ad280fb001059e4566132470fbf2318a12",
+        "sha256_in_prefix": "cd3ea586f81cf5a195f63f141394e4ad280fb001059e4566132470fbf2318a12",
+        "size_in_bytes": 5969
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/abbr.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "68c1c842d9bd15cc207992fbaf8e50d9e50370db394e6d7eba5faa066cead3f8",
+        "sha256_in_prefix": "68c1c842d9bd15cc207992fbaf8e50d9e50370db394e6d7eba5faa066cead3f8",
+        "size_in_bytes": 12839
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/admonition.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ed327883b7e728d143094dcb7330cf007145c6693e34a23b7fb5f0e9f5dd5a1e",
+        "sha256_in_prefix": "ed327883b7e728d143094dcb7330cf007145c6693e34a23b7fb5f0e9f5dd5a1e",
+        "size_in_bytes": 7605
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/attr_list.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f5bd55c540285d19d2f0945d9ccd97a3eaa896747f84cc82bbcf3921e19bf14f",
+        "sha256_in_prefix": "f5bd55c540285d19d2f0945d9ccd97a3eaa896747f84cc82bbcf3921e19bf14f",
+        "size_in_bytes": 10330
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/codehilite.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0fd021acea9768c55d86c97b048fe2bcd1546a09f2320619c977dcbac244f169",
+        "sha256_in_prefix": "0fd021acea9768c55d86c97b048fe2bcd1546a09f2320619c977dcbac244f169",
+        "size_in_bytes": 15732
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/def_list.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0f2d02388ce4dad8d75bf7e13dd2923aff7887d1d1064eed810bf9ccd9086815",
+        "sha256_in_prefix": "0f2d02388ce4dad8d75bf7e13dd2923aff7887d1d1064eed810bf9ccd9086815",
+        "size_in_bytes": 6187
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/extra.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5b287ef35004040c8289072baad4ff682b1642721e17d38faac93aad8514da9a",
+        "sha256_in_prefix": "5b287ef35004040c8289072baad4ff682b1642721e17d38faac93aad8514da9a",
+        "size_in_bytes": 2502
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/fenced_code.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "49c490b5c27904eee6cff316ab913cf6548613ff5b06234ed2a908007699e241",
+        "sha256_in_prefix": "49c490b5c27904eee6cff316ab913cf6548613ff5b06234ed2a908007699e241",
+        "size_in_bytes": 10014
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/footnotes.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "42e129f5e9b4e629b521a1c5b12ec9b0ce92eeadaecbc49f07584d2768db078c",
+        "sha256_in_prefix": "42e129f5e9b4e629b521a1c5b12ec9b0ce92eeadaecbc49f07584d2768db078c",
+        "size_in_bytes": 28614
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/legacy_attrs.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6eb5fcecdd339cb4ec3037c5432ca361d70645fd021e714ac3a6419a63721976",
+        "sha256_in_prefix": "6eb5fcecdd339cb4ec3037c5432ca361d70645fd021e714ac3a6419a63721976",
+        "size_in_bytes": 4035
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/legacy_em.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "27e5e287834b080e2bdfb0d9bfdc88af76828401ec2dd2525dad462357d8d608",
+        "sha256_in_prefix": "27e5e287834b080e2bdfb0d9bfdc88af76828401ec2dd2525dad462357d8d608",
+        "size_in_bytes": 2641
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/md_in_html.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "81e3d150708edb0cdd16597a0ab7b5365c3eb9afd6b2bb65c0081f04851ca0be",
+        "sha256_in_prefix": "81e3d150708edb0cdd16597a0ab7b5365c3eb9afd6b2bb65c0081f04851ca0be",
+        "size_in_bytes": 23743
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/meta.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "07a53db9e11ce17d0c5c1a781049450b4046766c6144fe27004779336a1274d3",
+        "sha256_in_prefix": "07a53db9e11ce17d0c5c1a781049450b4046766c6144fe27004779336a1274d3",
+        "size_in_bytes": 4135
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/nl2br.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c6d661c251ec7533190d2d45afd325ed344d3019ad12e6a6eca9ee619cb5d616",
+        "sha256_in_prefix": "c6d661c251ec7533190d2d45afd325ed344d3019ad12e6a6eca9ee619cb5d616",
+        "size_in_bytes": 1423
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/sane_lists.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d239f18657cb3f542193fb4b26b7c1ad67bf4dd06fa52a743cd2a1a89b643687",
+        "sha256_in_prefix": "d239f18657cb3f542193fb4b26b7c1ad67bf4dd06fa52a743cd2a1a89b643687",
+        "size_in_bytes": 3305
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/smarty.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4961e50e50cb9233edb08ff2660ed4eec9d230df264d384a68f2067e30695a5a",
+        "sha256_in_prefix": "4961e50e50cb9233edb08ff2660ed4eec9d230df264d384a68f2067e30695a5a",
+        "size_in_bytes": 9727
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/tables.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0fa7a793639f6e48ab2e905afc834fe782d4c446b3aaecaba66796032fdc670c",
+        "sha256_in_prefix": "0fa7a793639f6e48ab2e905afc834fe782d4c446b3aaecaba66796032fdc670c",
+        "size_in_bytes": 12015
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/toc.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "63c9245a35725d8a110126d9ffd2cb29cae3730fed8cf5f4e0521d8d2d9c0929",
+        "sha256_in_prefix": "63c9245a35725d8a110126d9ffd2cb29cae3730fed8cf5f4e0521d8d2d9c0929",
+        "size_in_bytes": 24634
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/__pycache__/wikilinks.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a99705744d2b6115274a4b01d75f74cef45ed0a7950b1bbab5ecd42365b1d800",
+        "sha256_in_prefix": "a99705744d2b6115274a4b01d75f74cef45ed0a7950b1bbab5ecd42365b1d800",
+        "size_in_bytes": 5340
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/abbr.py",
+        "path_type": "hardlink",
+        "sha256": "be0c6d9f4ba880f790ed5e12ff5b2df53314dc4eee6d4e079136746e96cef198",
+        "sha256_in_prefix": "be0c6d9f4ba880f790ed5e12ff5b2df53314dc4eee6d4e079136746e96cef198",
+        "size_in_bytes": 7141
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/admonition.py",
+        "path_type": "hardlink",
+        "sha256": "563d5590c7682b5817ebfefd1d2913d2609c9d788e1de10048dc0bd1d61f555b",
+        "sha256_in_prefix": "563d5590c7682b5817ebfefd1d2913d2609c9d788e1de10048dc0bd1d61f555b",
+        "size_in_bytes": 6566
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/attr_list.py",
+        "path_type": "hardlink",
+        "sha256": "bc174266724c253f02f542cfb02093e610d9d18c255938739d53b3d7e8f37899",
+        "sha256_in_prefix": "bc174266724c253f02f542cfb02093e610d9d18c255938739d53b3d7e8f37899",
+        "size_in_bytes": 7838
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/codehilite.py",
+        "path_type": "hardlink",
+        "sha256": "0a1966a4ce92fbe8fe50aeedf36f39f54a588e6f047ed7622ea9a00e7927c9eb",
+        "sha256_in_prefix": "0a1966a4ce92fbe8fe50aeedf36f39f54a588e6f047ed7622ea9a00e7927c9eb",
+        "size_in_bytes": 13503
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/def_list.py",
+        "path_type": "hardlink",
+        "sha256": "2773556ba0a595f64fb1ba09084c9c3f2461b630479ce9fc113ea8984bd5943a",
+        "sha256_in_prefix": "2773556ba0a595f64fb1ba09084c9c3f2461b630479ce9fc113ea8984bd5943a",
+        "size_in_bytes": 4029
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/extra.py",
+        "path_type": "hardlink",
+        "sha256": "d6f95e4f6f3892e79de07401b45f372234ae989568d2ade783a3234e454d7cd4",
+        "sha256_in_prefix": "d6f95e4f6f3892e79de07401b45f372234ae989568d2ade783a3234e454d7cd4",
+        "size_in_bytes": 2163
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/fenced_code.py",
+        "path_type": "hardlink",
+        "sha256": "f9f61299167d0d3610f073bd6ffefc8b8ee457256eea6715265a954cc773be8e",
+        "sha256_in_prefix": "f9f61299167d0d3610f073bd6ffefc8b8ee457256eea6715265a954cc773be8e",
+        "size_in_bytes": 8300
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/footnotes.py",
+        "path_type": "hardlink",
+        "sha256": "86c1f8452072806122db131608f4d2c544fbe8656b1fd7e4bc8ff4de4971dff7",
+        "sha256_in_prefix": "86c1f8452072806122db131608f4d2c544fbe8656b1fd7e4bc8ff4de4971dff7",
+        "size_in_bytes": 19373
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/legacy_attrs.py",
+        "path_type": "hardlink",
+        "sha256": "a1673236b7cfd05eb3b01a0139a0f9362c2b272cb8902a6040b975d8703b2465",
+        "sha256_in_prefix": "a1673236b7cfd05eb3b01a0139a0f9362c2b272cb8902a6040b975d8703b2465",
+        "size_in_bytes": 2788
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/legacy_em.py",
+        "path_type": "hardlink",
+        "sha256": "f99ff0e0f106492f9783edbe06d1809d7c30cb983918382fdad9e00129cf8318",
+        "sha256_in_prefix": "f99ff0e0f106492f9783edbe06d1809d7c30cb983918382fdad9e00129cf8318",
+        "size_in_bytes": 1693
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/md_in_html.py",
+        "path_type": "hardlink",
+        "sha256": "2ccdc578d12b7c94c4e85d76e5b0984b3b106609054c29a294de0e66ada33763",
+        "sha256_in_prefix": "2ccdc578d12b7c94c4e85d76e5b0984b3b106609054c29a294de0e66ada33763",
+        "size_in_bytes": 19785
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/meta.py",
+        "path_type": "hardlink",
+        "sha256": "bffe14abb9db710efa575600bea54f88d2db44b2101c9b277ec93eb4def44666",
+        "sha256_in_prefix": "bffe14abb9db710efa575600bea54f88d2db44b2101c9b277ec93eb4def44666",
+        "size_in_bytes": 2600
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/nl2br.py",
+        "path_type": "hardlink",
+        "sha256": "a8ee45527ae40073ed09f1df15b63909b9b5855856ec28b74d167fffc133c627",
+        "sha256_in_prefix": "a8ee45527ae40073ed09f1df15b63909b9b5855856ec28b74d167fffc133c627",
+        "size_in_bytes": 1102
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/sane_lists.py",
+        "path_type": "hardlink",
+        "sha256": "a2000a726ee012971757b7d24dff09647e5874a02cb0f084394cdd18cdc2f53c",
+        "sha256_in_prefix": "a2000a726ee012971757b7d24dff09647e5874a02cb0f084394cdd18cdc2f53c",
+        "size_in_bytes": 2150
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/smarty.py",
+        "path_type": "hardlink",
+        "sha256": "3370f4d7905cbd774a8bf0ce861654d4440af1e759615b34b0ed360bd251a241",
+        "sha256_in_prefix": "3370f4d7905cbd774a8bf0ce861654d4440af1e759615b34b0ed360bd251a241",
+        "size_in_bytes": 11238
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/tables.py",
+        "path_type": "hardlink",
+        "sha256": "7f76c5a7e7c0da6d87c2c0de05390b975c8efd22185f45d96baac7b594a6ceed",
+        "sha256_in_prefix": "7f76c5a7e7c0da6d87c2c0de05390b975c8efd22185f45d96baac7b594a6ceed",
+        "size_in_bytes": 8739
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/toc.py",
+        "path_type": "hardlink",
+        "sha256": "be0e6ce44f320f1a352ad0bbe4a085197d5227c3566f9e881d4904c0b9eee097",
+        "sha256_in_prefix": "be0e6ce44f320f1a352ad0bbe4a085197d5227c3566f9e881d4904c0b9eee097",
+        "size_in_bytes": 18332
+      },
+      {
+        "_path": "Lib/site-packages/markdown/extensions/wikilinks.py",
+        "path_type": "hardlink",
+        "sha256": "8fb0f6b28ce271aeaca973946bf1ae017a88cf1a7eec78bad1b7d7ca68ae99af",
+        "sha256_in_prefix": "8fb0f6b28ce271aeaca973946bf1ae017a88cf1a7eec78bad1b7d7ca68ae99af",
+        "size_in_bytes": 3285
+      },
+      {
+        "_path": "Lib/site-packages/markdown/htmlparser.py",
+        "path_type": "hardlink",
+        "sha256": "51c5f57c5660336c7c9b3c86b05a9668b7e58006999ac0e1665c325d79c0aece",
+        "sha256_in_prefix": "51c5f57c5660336c7c9b3c86b05a9668b7e58006999ac0e1665c325d79c0aece",
+        "size_in_bytes": 17216
+      },
+      {
+        "_path": "Lib/site-packages/markdown/inlinepatterns.py",
+        "path_type": "hardlink",
+        "sha256": "7fa0587a0874c28085c48ae92d4a059a835574760bdf87d51005f568e1112b3f",
+        "sha256_in_prefix": "7fa0587a0874c28085c48ae92d4a059a835574760bdf87d51005f568e1112b3f",
+        "size_in_bytes": 38458
+      },
+      {
+        "_path": "Lib/site-packages/markdown/postprocessors.py",
+        "path_type": "hardlink",
+        "sha256": "bd30e317d0b1e125e562d51298780d77a4c822778ed4d5d98d3fc339b725780d",
+        "sha256_in_prefix": "bd30e317d0b1e125e562d51298780d77a4c822778ed4d5d98d3fc339b725780d",
+        "size_in_bytes": 4493
+      },
+      {
+        "_path": "Lib/site-packages/markdown/preprocessors.py",
+        "path_type": "hardlink",
+        "sha256": "a6ae4d9c72a4392550788a3e6a30be62de3892fc8c57dec3d381413905dcb493",
+        "sha256_in_prefix": "a6ae4d9c72a4392550788a3e6a30be62de3892fc8c57dec3d381413905dcb493",
+        "size_in_bytes": 3224
+      },
+      {
+        "_path": "Lib/site-packages/markdown/serializers.py",
+        "path_type": "hardlink",
+        "sha256": "62d005610a0e769fd3026606a30ea7068d1e07a23e4a5e0f4cb74b0df4091f04",
+        "sha256_in_prefix": "62d005610a0e769fd3026606a30ea7068d1e07a23e4a5e0f4cb74b0df4091f04",
+        "size_in_bytes": 7174
+      },
+      {
+        "_path": "Lib/site-packages/markdown/test_tools.py",
+        "path_type": "hardlink",
+        "sha256": "32d37871fdd93c3b5bf37c172d3a25fb7ab7688191224276cd6afa7ddf918151",
+        "sha256_in_prefix": "32d37871fdd93c3b5bf37c172d3a25fb7ab7688191224276cd6afa7ddf918151",
+        "size_in_bytes": 8662
+      },
+      {
+        "_path": "Lib/site-packages/markdown/treeprocessors.py",
+        "path_type": "hardlink",
+        "sha256": "42d5a3e4ca87ddd37985fd521e0ae26645757594a4f3ffee9c276e62e69d1459",
+        "sha256_in_prefix": "42d5a3e4ca87ddd37985fd521e0ae26645757594a4f3ffee9c276e62e69d1459",
+        "size_in_bytes": 17652
+      },
+      {
+        "_path": "Lib/site-packages/markdown/util.py",
+        "path_type": "hardlink",
+        "sha256": "274656b2fb82ffbd6cc7fb8a49890704803855d8a3c50298e5b93add26dd286d",
+        "sha256_in_prefix": "274656b2fb82ffbd6cc7fb8a49890704803855d8a3c50298e5b93add26dd286d",
+        "size_in_bytes": 13943
+      },
+      {
+        "_path": "Scripts/markdown_py-script.py",
+        "path_type": "hardlink",
+        "sha256": "ae281a611a83ccc284de58baf8d3ac40edf7e082eb28397615dabfc452d12723",
+        "sha256_in_prefix": "ae281a611a83ccc284de58baf8d3ac40edf7e082eb28397615dabfc452d12723",
+        "size_in_bytes": 209
+      },
+      {
+        "_path": "Scripts/markdown_py.exe",
+        "path_type": "hardlink",
+        "sha256": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059",
+        "sha256_in_prefix": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059",
+        "size_in_bytes": 54032
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "0bd35b687f6e4fce387efee468c5a60957637c543aea06857278f285a523e765",
+  "size": 221767,
+  "subdir": "win-64",
+  "timestamp": 1767787390000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/markdown-3.10-py311haa95532_0.conda",
+  "version": "3.10"
+}
